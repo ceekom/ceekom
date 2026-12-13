@@ -12,5 +12,10 @@
 
 <img width="3274" height="1098" alt="Untitled23_20261212111603" src="https://github.com/user-attachments/assets/fb5a5faa-0a83-4e40-bbe3-90648f0e9936" />
 
+
 <p align="center">
-  <span style="color: #B72D43;">Takemichi's #1 fan!!</span>
+
+
+
+$$\color{#FFCCAF}{\text{✦. +. ✦. +. ✦}}$$
+
