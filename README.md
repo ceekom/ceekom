@@ -22,3 +22,8 @@ $$\color{#F4EAEB}{\text{︶ ⏝ ︶ ୨୧ ︶ ⏝ ︶}}$$
 $$\color{#B72D43}{\text{" Takemichi's sweetheart !! "}}$$
 
 
+<p align="center">
+<a href="https://colormytree.me/2026/01M9PRTCAPAET4TMD5FNDEHA9N">
+  <img src="https://files.catbox.moe/yx1d2g.png" alt="Description" width="100">
+</a>
+$$\color{#F4EAEB}{\text{sign tree!}}$$
