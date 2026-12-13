@@ -17,5 +17,5 @@
 
 
 
-$$\color{#FFCCAF}{\text{✦. +. ✦. +. ✦}}$$
+$$\color{#F4EAEB}{\text{︶ ⏝ ︶ ୨୧ ︶ ⏝ ︶}}$$
 
